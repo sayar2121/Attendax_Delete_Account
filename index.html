@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttendX24 - Account Deletion Request</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="assets/A24.png" alt="AttendX24 Logo" class="logo">
+            <h1>AttendX24 Account Deletion</h1>
+            <p>Manage your data and account deletion requests securely.</p>
+        </header>
+
+        <section class="policy-section">
+            <h2>Data Deletion Policy</h2>
+            <p>At AttendX24, we value your privacy. As an employee using our attendance and payroll platform, you have the right to request the deletion of your account and associated data.</p>
+            
+            <div class="data-lists">
+                <div class="data-card deleted-data">
+                    <h3>Data We Delete</h3>
+                    <ul>
+                        <li>Personal Identification Information (Name, Email, Phone)</li>
+                        <li>Biometric and Fingerprint Data Templates</li>
+                        <li>Facial Recognition Photographs</li>
+                        <li>Daily Attendance Logs</li>
+                        <li>Device Information</li>
+                    </ul>
+                </div>
+                
+                <div class="data-card kept-data">
+                    <h3>Data We Retain</h3>
+                    <ul>
+                        <li>Salary Slips and Payroll History (Kept for 7 years for legal & tax compliance)</li>
+                        <li>Anonymized aggregate usage data</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="retention-notice">
+                <strong>Retention Period:</strong> Upon submitting a deletion request, your account will be suspended immediately. A 30-day grace period applies before permanent deletion of eligible data, during which the request can be canceled by your employer's HR department.
+            </div>
+        </section>
+
+        <section class="steps-section">
+            <h2>Steps to Request Deletion</h2>
+            <ol>
+                <li>Fill out the form below with your registered Employee ID and Email Address.</li>
+                <li>Select the type of deletion (Specific Data or Full Account).</li>
+                <li>Submit the request.</li>
+                <li>Your HR administrator will be notified, and the deletion process will begin.</li>
+            </ol>
+        </section>
+
+        <section class="form-section">
+            <h2>Submit Deletion Request</h2>
+            <form id="deletionForm">
+                <div class="form-group">
+                    <label for="employeeName">Employee Name</label>
+                    <input type="text" id="employeeName" required placeholder="e.g. John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="employeeId">Employee ID</label>
+                    <input type="text" id="employeeId" required placeholder="e.g. EMP1023">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Registered Email Address</label>
+                    <input type="email" id="email" required placeholder="your.name@company.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="deletionType">What would you like to delete?</label>
+                    <select id="deletionType" required>
+                        <option value="" disabled selected>Select an option...</option>
+                        <option value="biometric">Only Biometric/Photo Data</option>
+                        <option value="account">Delete Entire Account</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason for Deletion (Optional)</label>
+                    <textarea id="reason" rows="3" placeholder="Please tell us why..."></textarea>
+                </div>
+
+                <div class="form-group terms">
+                    <input type="checkbox" id="confirmTerms" required>
+                    <label for="confirmTerms">I understand that deleting my account will remove my access to AttendX24, and I have read the data retention policy.</label>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">Request Deletion</button>
+            </form>
+
+            <div id="successMessage" class="hidden success-message">
+                <h3>Request Submitted Successfully</h3>
+                <p>We have received your request. Your HR administrator will be notified to process the account deletion.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 AttendX24. All rights reserved. | <a href="https://attendx24.com">Visit Main Website</a></p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
